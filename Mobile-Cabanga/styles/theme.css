@@ -1,0 +1,33 @@
+:root {
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+  --font-body: "Avenir Next", "Segoe UI", sans-serif;
+  --font-mono: "Menlo", "SFMono-Regular", monospace;
+
+  --color-app-bg: 245 242 235;
+  --color-panel: 255 252 247;
+  --color-panel-alt: 240 234 223;
+  --color-line: 207 198 181;
+  --color-ink: 26 34 46;
+  --color-muted: 98 108 122;
+  --color-accent: 11 108 177;
+  --color-accent-soft: 220 238 250;
+  --color-success: 34 130 94;
+  --color-success-soft: 219 243 233;
+  --color-danger: 182 47 47;
+  --color-warning: 216 135 28;
+}
+
+.dark {
+  --color-app-bg: 17 24 39;
+  --color-panel: 28 39 55;
+  --color-panel-alt: 20 30 43;
+  --color-line: 64 78 100;
+  --color-ink: 242 245 249;
+  --color-muted: 164 177 194;
+  --color-accent: 104 191 255;
+  --color-accent-soft: 29 69 97;
+  --color-success: 102 214 163;
+  --color-success-soft: 34 71 56;
+  --color-danger: 255 127 127;
+  --color-warning: 244 183 87;
+}
